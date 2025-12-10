@@ -1,0 +1,55 @@
+.btn {
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Variants */
+.btn--primary {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+.btn--secondary {
+    background-color: #6c757d;
+    color: #ffffff;
+}
+
+.btn--success {
+    background-color: #28a745;
+    color: #ffffff;
+}
+
+/* Sizes */
+.btn--small {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.btn--medium {
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.btn--large {
+    padding: 14px 28px;
+    font-size: 16px;
+}
+
+/* States */
+.btn:hover:not(:disabled) {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
